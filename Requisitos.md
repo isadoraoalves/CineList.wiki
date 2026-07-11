@@ -28,6 +28,22 @@ Nesta seção, documento as histórias de usuário que mapeei para o desenvolvim
   * Ao clicar no botão de submissão, a lista de filmes deve ser imediatamente atualizada na interface gráfica sem necessidade de eu reinicializar o servidor.
 * **Status:** 🚀 Entregue com sucesso por mim na Sprint 2.
 
+## 📋 Histórias que desenvolvi na Sprint 3
+
+### [História 5] Edição de Filme
+* **História:** Como um usuário logado, quero alterar os detalhes ou a nota de um filme que já cadastrei para corrigir erros ou mudar minha opinião sobre ele.
+* **Critérios de Aceitação:**
+  * O sistema deve exibir um gatilho de edição para cada registro.
+  * Ao acionar a edição, o formulário principal deve ser preenchido com os dados atuais do filme.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 3.
+
+### [História 6] Exclusão de Filme
+* **História:** Como um usuário logado, quero deletar um filme da minha lista para remover títulos que adicionei por engano.
+* **Critérios de Aceitação:**
+  * Cada item deve apresentar uma opção clara de remoção.
+  * O registro deve ser eliminado instantaneamente da memória e da listagem gráfica após a confirmação.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 3.
+
 ## ⚙️ Requisitos Não-Funcionais (RNF)
 
 Para garantir o bom funcionamento e a manutenibilidade do meu software, estabeleci e implementei os seguintes requisitos não-funcionais:
