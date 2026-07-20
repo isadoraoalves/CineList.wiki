@@ -44,6 +44,24 @@ Nesta seção, documento as histórias de usuário que mapeei para o desenvolvim
   * O registro deve ser eliminado instantaneamente da memória e da listagem gráfica após a confirmação.
 * **Status:** 🚀 Entregue com sucesso por mim na Sprint 3.
 
+## 📋 Histórias que desenvolvi na Sprint 4
+
+### [História 1] Cadastro de Conta
+* **História:** Como um usuário visitante, quero criar uma conta no sistema para ter meu próprio catálogo de filmes reservado.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 4.
+
+### [História 2] Autenticação e Login
+* **História:** Como um usuário cadastrado, quero fazer login com meu usuário para acessar meus filmes salvos com segurança.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 4.
+
+### [História 7] Filtrar Filmes por Gênero
+* **História:** Como um usuário com muitos filmes salvos, quero filtrar a listagem por gênero para encontrar mais rápido o que procuro.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 4.
+
+### [História 8] Painel de Estatísticas (Dashboard)
+* **História:** Como um usuário cinéfilo, quero ver no topo da tela o total de filmes que já assisti e a minha nota média geral para acompanhar meu progresso.
+* **Status:** 🚀 Entregue com sucesso por mim na Sprint 4.
+
 ## ⚙️ Requisitos Não-Funcionais (RNF)
 
 Para garantir o bom funcionamento e a manutenibilidade do meu software, estabeleci e implementei os seguintes requisitos não-funcionais:
