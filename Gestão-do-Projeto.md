@@ -19,6 +19,13 @@ No CineList, adotei uma versão adaptada da metodologia ágil Scrum para o meu c
 * **Data de Término:** 08/07
 * **Objetivo da Sprint:** Implementar a arquitetura base do meu sistema, criando o servidor backend inicial e habilitando a visualização e inserção de novos dados por meio de uma interface gráfica operacional.
 
+## 🏃‍♂️ Meu Ciclo de Desenvolvimento: Sprint 4
+
+* **Data de Início:** 20/07
+* **Data de Término:** 23/07
+* **Objetivo da Sprint:** Concluir o escopo completo do produto (100% do Backlog entregue), agregando filtros de busca, painel estatístico e simulação de autenticação.
+* **Resultado:** 8 de 8 histórias entregues com sucesso, sem transbordo de tarefas.
+
 ## 🎯 Cerimônias que Realizei
 
 1. **Sprint Planning (Planejamento):** Realizei essa cerimônia para selecionar as histórias prioritárias do meu Backlog. Decidi puxar as funcionalidades cruciais de visualização e cadastro (CRUD básico) para validar o ciclo completo de envio de requisições de ponta a ponta (Frontend para Backend).
