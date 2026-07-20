@@ -8,5 +8,8 @@ O CineList é uma aplicação web projetada para o gerenciamento de um catálogo
 ## 💡 Motivação
 A escolha pelo desenvolvimento do CineList se deu pela necessidade de praticar os conceitos de Engenharia de Software e a metodologia ágil Scrum por meio de um produto que possui um escopo claro (CRUD completo), mas que permite aplicar conceitos sólidos de orientação a objetos no backend e design de interface focado na experiência do usuário no frontend.
 
-Sprint 1:
+Sprint 2:
 <img width="1220" height="815" alt="Captura de tela 2026-07-01 195915" src="https://github.com/user-attachments/assets/e5817ce5-9127-44d0-a775-2b8a17a380ed" />
+
+Sprint 3:
+<img width="890" height="300" alt="Captura de tela 2026-07-20 120439" src="https://github.com/user-attachments/assets/c952e22f-22c0-4e96-807f-06292f158527" />
