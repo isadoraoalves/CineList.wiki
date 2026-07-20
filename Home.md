@@ -19,6 +19,5 @@ Sprint 4:
 
 <img width="991" height="222" alt="image" src="https://github.com/user-attachments/assets/1e7d672c-43e7-4839-878d-34392d25cc47" />
 
-
 <img width="540" height="425" alt="image" src="https://github.com/user-attachments/assets/8438fa82-e515-4748-b3ef-96bac32d9df7" />
 
