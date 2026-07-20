@@ -13,3 +13,11 @@ Sprint 2:
 
 Sprint 3:
 <img width="890" height="300" alt="Captura de tela 2026-07-20 120439" src="https://github.com/user-attachments/assets/c952e22f-22c0-4e96-807f-06292f158527" />
+
+Sprint 4:
+<img width="932" height="227" alt="image" src="https://github.com/user-attachments/assets/97dfc378-c957-42c8-bceb-b67eb55ea953" />
+
+<img width="670" height="833" alt="image" src="https://github.com/user-attachments/assets/8b73affb-2f9b-4d1d-8b29-425f7408525a" />
+
+
+
