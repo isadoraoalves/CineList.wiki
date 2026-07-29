@@ -40,6 +40,14 @@ pip install fastapi uvicorn pydantic
 
 ### 🛠️ Iniciar o Servidor:
 
+py -m uvicorn main:app --reload
+
+Acessar a Aplicação:
+Abra o navegador no endereço: http://localhost:8000
+
+🔑 Credenciais de Teste Pré-carregadas
+E-mail: isa@email.com
+Senha: 123
 
 ## 💡 Motivação
 A escolha pelo desenvolvimento do CineList se deu pela necessidade de praticar os conceitos de Engenharia de Software e a metodologia ágil Scrum por meio de um produto que possui um escopo claro (CRUD completo), mas que permite aplicar conceitos sólidos de orientação a objetos no backend e design de interface focado na experiência do usuário no frontend.
