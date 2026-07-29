@@ -19,7 +19,7 @@ A escolha pelo desenvolvimento do CineList surgiu da busca por solucionar a frag
 
 ---
 
-## 🚀 2. Como Executar o Projeto em Outra Máquina
+## 🚀 2. Como executar o projeto em sua máquina
 
 Para executar o **CineList** em um novo ambiente local, siga as etapas abaixo:
 
